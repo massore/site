@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../styles/2.1.css">
+    <title>Заказ :: Йокогама: суши-бар</title>
+</head>
+<body>
+    <header>
+        <h1>Суши-бар<br>
+
+        <span class="bar-title">Йокогама</span></h1>
+    </header>
+    
+    <nav>
+        <div><a href="../index.html">Главная</a></div>
+        <div><a href="sashimi.html">Сашими</a></div>
+        <div><a href="sushi.html">Суши</a></div>
+        <div><a href="rolls.html">Роллы</a></div>
+        <div><a href="price-list.html">Прайс-лист</a></div>
+        <div>Заказ</div>    
+    </nav>
+
+    <main>
+        <h2>Заказ блюд</h2>
+        
+        <form action="mailto:order@yokogama.ru" method="post" enctype="text/plain">
+            
+            <p>
+                <label for="name">Как к Вам обращаться?</label>
+
+                <input type="text" name="name" id="name" required>
+                <span></span>
+            </p>
+
+            <p>
+                <label for="dishes">Что желаете заказать?</label>
+
+                <select name="dishes" id="dishes" size="6" multiple required>
+                    <optgroup label="Суши">
+                        <option value="chuka">Чукка</option>
+                        <option value="maguro">Магуро</option>
+                        <option value="tobiko">Тобико</option>
+                    </optgroup>
+                    <optgroup label="Сашими">
+                        <option value="unagi">Унаги</option>
+                        <option value="hamachi">Хамачи</option>
+                    </optgroup>
+                    <optgroup label="Роллы">
+                        <option value="kunsei">Кунсэй батакон</option>
+                        <option value="arigato">Аригато</option>
+                        <option value="mexican">Мексиканский</option>
+                    </optgroup>
+                </select>
+                <span></span>
+            </p>
+
+            <p>
+                <label for="phone">Ваш телефон:</label>
+
+                <input type="tel" name="phone" id="phone" required>
+                <span></span>
+            </p>
+
+            <p>
+                Упаковка:
+
+               <fieldset>
+    <legend>Дополнительно</legend>
+    
+    <p>
+
+        <input type="radio" name="package" id="package1" value="standard" checked>
+        <label for="package1"> стандартная</label>
+
+        
+        <input type="radio" name="package" id="package2" value="gift">
+        <label for="package2"> подарочная</label>
+
+        
+        <input type="radio" name="package" id="package3" value="eco">
+        <label for="package3"> экологически чистая</label>
+    </p>
+
+    <p>
+        <input type="checkbox" name="urgent" id="urgent">
+        <label for="urgent">Срочный заказ</label>
+    </p>
+
+    <p>
+        <label for="addenda">Примечания:</label>
+
+        <textarea name="addenda" id="addenda" rows="4" cols="40"></textarea>
+    </p>
+</fieldset>
+
+        </form>
+    </main>
+    
+    <footer>
+        <address>Наш адрес: ул. Зеленая, 17.</address>
+        <p>&copy; читатели книги.</p>
+    </footer>
+</body>
+</html>
